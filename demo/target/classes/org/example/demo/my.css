@@ -1,0 +1,103 @@
+
+.root {
+    -fx-background-color: linear-gradient(to bottom right, #f0f4f8, #d9e2ec);
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-font-size: 14px;
+    -fx-text-fill: #34495e;
+    -fx-padding: 20;
+}
+
+
+.button {
+    -fx-background-color: linear-gradient(to bottom, #4caf50, #388e3c);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-padding: 8 18 8 18;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 4, 0, 0, 2);
+    -fx-border-width: 0;
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom, #66bb6a, #2e7d32);
+}
+
+.button:pressed {
+    -fx-background-color: linear-gradient(to bottom, #2e7d32, #1b5e20);
+}
+
+
+#btnExit {
+    -fx-background-color: linear-gradient(to bottom, #e74c3c, #c0392b);
+}
+
+#btnExit:hover {
+    -fx-background-color: linear-gradient(to bottom, #ff5c5c, #c0392b);
+}
+
+#btnExit:pressed {
+    -fx-background-color: #a93226;
+}
+
+
+.text-field {
+    -fx-background-radius: 8;
+    -fx-background-color: #ffffff;
+    -fx-border-color: #b0bec5;
+    -fx-border-radius: 8;
+    -fx-padding: 6 12 6 12;
+    -fx-font-size: 13px;
+}
+
+.text-field:focused {
+    -fx-border-color: #4caf50;
+    -fx-effect: dropshadow(gaussian, rgba(76,175,80,0.3), 6, 0, 0, 0);
+}
+
+
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cfd8dc;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-table-cell-border-color: transparent;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: linear-gradient(to bottom, #4caf50, #388e3c);
+    -fx-background-radius: 8 8 0 0;
+}
+
+.table-view .column-header,
+.table-view .table-column {
+    -fx-text-fill: black;
+
+    -fx-alignment: LEFT;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #f5f7fa;
+}
+
+.table-row-cell:even {
+    -fx-background-color: #ffffff;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #a5d6a7;
+}
+
+
+.label {
+    -fx-text-fill: #2c3e50;
+    -fx-font-size: 16px;
+}
+
+.dialog-pane .content {
+    -fx-wrap-text: true;      
+    -fx-text-alignment: left;
+    -fx-font-size: 14px;
+    -fx-text-fill: #34495e;
+}
+
